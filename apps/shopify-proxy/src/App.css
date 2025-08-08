@@ -1,0 +1,255 @@
+.btn-group {
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+}
+
+
+/** Login Form CSS... Date: 20-July-2023 */
+/* LoginForm.css */
+
+/* Add the CSS styles here */
+/* .login-card__content {
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+  
+  .main-card-section {
+    text-align: center;
+  }
+  
+  .ui-heading {
+    font-size: 24px;
+    margin-bottom: 10px;
+  }
+  
+  .ui-subheading {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 20px;
+  }
+  
+  .next-input-wrapper {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .next-label {
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 5px;
+  }
+  
+  .next-input {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+    line-height: 1.5;
+    transition: border-color 0.2s ease-in-out;
+  }
+  
+  .next-input:focus {
+    outline: none;
+    border-color: #007bff;
+    box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.2);
+  }
+  
+  button[type="submit"] {
+    margin-top: 15px;
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s ease-in-out;
+  }
+  
+  button[type="submit"]:hover {
+    background-color: #0056b3;
+  }
+  
+  button[type="submit"]:focus {
+    outline: none;
+  }
+  
+  .combined-email-field-wrapper {
+    margin-bottom: 15px;
+  }
+  
+  .error-message {
+    color: red;
+    font-size: 14px;
+    margin-top: 5px;
+  }
+   */
+
+/* @media (min-width: 1025px) {
+    .page-main .page-content {
+        margin-left: 10vw;
+        margin-right: 10vw;
+    }
+
+    @media (min-width: 500px) {
+        .page-main .page-content {
+            width: 100%;
+        }
+    }
+} */
+
+/* .page-content {
+    margin-left: 10vw;
+    margin-right: 10vw;
+}
+.page-content {
+    margin: 0;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 100%;
+    flex-direction: column;
+}
+
+
+
+.login-card {
+    padding: 1.3125rem 1.3125rem 0;
+}
+
+.login-card,
+.login-footer,
+.recaptcha-branding {
+    display: block;
+}
+
+
+.login-card__content .main-card-section>.ui-heading, .login-card__content .main-card-section__header>.ui-heading {
+    margin-bottom: 0.5625rem;
+}
+.login-card__content .main-card-section>.ui-heading, .login-card__content .main-card-section__header>.ui-heading {
+    font-size: 1.5rem;
+    line-height: 1.2em;
+    margin-bottom: 0.25rem;
+}
+
+
+.login-card .login-card__header {
+    margin-bottom: 2.375rem;
+}
+.login-card .login-card__header {
+    margin-bottom: 2.375rem;
+}
+a:-webkit-any-link {
+    color: -webkit-link;
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+
+.next-input-wrapper {
+    display: flex;
+} */
+
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.card {
+  width: 380px;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+h2 {
+  color: #007BFF;
+  margin-bottom: 20px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  text-align: left;
+  margin-bottom: 5px;
+}
+
+input {
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+
+button {
+  padding: 10px;
+  background-color: #007BFF;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.switch {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.switch a {
+  color: #007BFF;
+  text-decoration: none;
+}
+
+
+.login-card__logo {
+  font-size: 1.3rem;
+  font-weight: 200;
+}
+
+.input-label {
+  font-size: 0.85rem;
+}
+
+.login-header {
+  text-align: left;
+}
+
+.error-message {
+  text-align: left;
+  padding: 0 4px;
+  margin: 0 0 15px 0;
+  color: red;
+  font-size: 0.85rem;
+}
+
+.input-error {
+  border: 2px solid #f40505 !important;
+}
+
+/* Add the red border when the input element is focused */
+.input-error:focus {
+  border: 2px solid #f40505 !important;
+}

@@ -1,0 +1,149 @@
+type Money {
+  amount: String!
+  currencyCode: String!
+}
+
+type Address {
+  firstName: String
+  lastName: String
+  address1: String
+  address2: String
+  city: String
+  province: String
+  country: String
+  zip: String
+  company: String
+  phone: String
+}
+
+type Image {
+  id: ID!
+  url: String!
+}
+
+type ProductVariant {
+  id: ID!
+  title: String!
+  price: Money!
+  availableForSale: Boolean!
+  image: Image
+}
+
+type OrderLineItem {
+  title: String!
+  currentQuantity: Int!
+  originalQuantity: Int!
+  variant: ProductVariant
+}
+
+type OrderLineItemEdge {
+  node: OrderLineItem
+}
+
+type OrderLineItemConnection {
+  edges: [OrderLineItemEdge]
+  pageInfo: PageInfo!
+}
+
+type FulfillmentLineItem {
+  lineItem: OrderLineItem
+  quantity: Int
+}
+
+type TrackingInfo {
+  number: String
+  url: String
+}
+
+type Fulfillment {
+  trackingCompany: String
+  trackingInfo(first: Int): [TrackingInfo]
+  fulfillmentLineItems(first: Int, after: String): [FulfillmentLineItem]
+}
+
+type MetaEvent {
+  timestamp: String
+  description: String
+  type: String
+}
+
+type AllocationLineItem {
+  id: String
+  referenceId: String
+  events: [MetaEvent]
+  info: [MetaEvent]
+}
+
+type Allocation {
+  allocationId: String
+  fulfillmentOrderId: String
+  events: [MetaEvent]
+  lineItems: [AllocationLineItem]
+}
+
+type MetaData {
+  shipments: [Allocation]
+}
+
+type Order {
+  id: ID!
+  name: String!
+  orderNumber: Int!
+  phone: String!
+  email: String!
+  currencyCode: String!
+  shippingAddress: Address!
+  processedAt: String!
+  totalPrice: Money!
+  totalTax: Money!
+  subtotalPrice: Money!
+  totalShippingPrice: Money!
+  statusUrl: String!
+  billingAddress: Address
+  meta: MetaData
+  lineItems(first: Int, after: String): OrderLineItemConnection
+}
+
+type OrderEdge {
+  node: Order
+}
+
+type PageInfo {
+  hasNextPage: Boolean!
+  hasPreviousPage: Boolean!
+}
+
+type OrderConnection {
+  edges: [OrderEdge]
+  pageInfo: PageInfo!
+}
+
+type Customer {
+  id: ID!
+  email: String!
+  firstName: String!
+  lastName: String!
+  orders(first: Int, after: String): OrderConnection
+}
+
+type Query {
+  customer(customerAccessToken: String!): Customer
+}
+
+input LineItemInput {
+   oid: ID!
+   id: ID!
+   quantity: Int!
+}
+
+input OrderItemsCancelInput {
+   customerAccessToken: String!
+   items: [LineItemInput!]!
+   reason: String!
+   comments: String
+   resolution: String
+}
+
+type Mutation {
+   orderItemsCancel(input: OrderItemsCancelInput!): [Order]
+}

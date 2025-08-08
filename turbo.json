@@ -1,0 +1,26 @@
+{
+  "$schema": "https://turbo.build/schema.json",
+  "globalDependencies": ["**/.env.*local"],
+  "pipeline": {
+    "build": {
+      "dependsOn": ["^build"],
+      "outputs": ["dist/**", ".next/**"],
+      "env": [
+        "GPC_DOMAIN_NAME",
+        "GPC_CERT_ARN",
+        "GPC_MULTIPASS_KEY",
+        "GPC_SHOPIFY_CLIENT_ID",
+        "GPC_SHOPIFY_CLIENT_SECRET",
+        "AFTERSHIP_API_KEY",
+        "GPC_SHOPIFY_STOREFRONT_KEY",
+        "GPC_SHOPIFY_DOMAIN"
+      ] 
+    },
+    "lint": {
+      "outputs": []
+    },
+    "dev": {
+      "cache": false
+    }
+  }
+}

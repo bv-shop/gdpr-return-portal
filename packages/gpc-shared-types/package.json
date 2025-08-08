@@ -1,0 +1,11 @@
+{
+  "name": "gpc-shared-types",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Typescript definitions for the @types/ package",
+  "main": "src/index.js",
+  "types": "src/index.ts",
+  "dependencies": {
+    "typescript": "^4.9.3"
+  }
+}
